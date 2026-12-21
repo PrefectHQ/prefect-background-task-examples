@@ -250,7 +250,7 @@ Let's give it some task runs.
 Step 3: Create a file named `task_submitter.py` and save the following code in it.
 
 ```python
-from tasks import my_background_task
+from task_worker import my_background_task
 
 if __name__ == "__main__":
     my_background_task.delay("Agrajag")
@@ -282,7 +282,7 @@ Step 7: Submit multiple tasks to the task worker.
 Modify the `task_submitter.py` file to submit multiple tasks to the task worker with different inputs:
 
 ```python
-from tasks import my_background_task
+from task_worker import my_background_task
 
 if __name__ == "__main__":
     my_background_task.delay("Ford")
